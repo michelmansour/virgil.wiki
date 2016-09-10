@@ -1,5 +1,5 @@
 ## Features
-* [Sessions](Sessions.md)
+* [Sessions](Sessions)
 * Annotations
 
 ## Technical Tasks
